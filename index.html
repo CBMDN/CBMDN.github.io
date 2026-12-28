@@ -636,6 +636,7 @@
                     <li>Node.js</li>
                     <li>RESTful APIs</li>
                     <li>JWT Authentication</li>
+                    <li>Real-time apps (Socket.IO)</li>
                 </ul>
             </div>
 
@@ -685,7 +686,60 @@
 
     <!-- Projects Section -->
     <section id="projects">
-        <h2 class="section-title">Featured Projects</h2>
+        <h2 class="section-title">Projects</h2>
+
+      <!-- Latest Project: Referral Management Platform -->
+        <div class="featured-project">
+            <span class="featured-badge">🚀 Latest Project</span>
+            <h3 class="project-title">Hospital Referral Management Platform</h3>
+            <p class="project-description">
+                A real-time, full-stack platform that manages emergency patient referrals from ten local health
+                facilities into Ndola Teaching Hospital. It captures a structured referral, triages the patient
+                automatically, and alerts the ER, blood bank and the right specialty teams before the ambulance arrives.
+                Built as a working prototype for the referral pathway.
+            </p>
+
+            <div class="project-features">
+                <h4>🎯 Key Features</h4>
+                <div class="features-grid">
+                    <div class="feature-item">Structured referral form: history, provisional diagnosis (ICD-10), vitals and initial management</div>
+                    <div class="feature-item">Automatic triage scoring (TEWS-based) with emergency overrides</div>
+                    <div class="feature-item">Pathway routing that alerts the ER, blood bank, theatre, ICU and specialties</div>
+                    <div class="feature-item">Live incoming-patient board, updated instantly over WebSockets</div>
+                    <div class="feature-item">Ambulance dispatch with a full status lifecycle and audit trail</div>
+                    <div class="feature-item">Re-triage and alerts when a patient deteriorates en route</div>
+                    <div class="feature-item">Offline-first form that saves on the device and syncs when the signal returns</div>
+                    <div class="feature-item">Seven user roles, each seeing only the data it needs</div>
+                </div>
+            </div>
+
+            <div class="project-features">
+                <h4>🔒 Security & Reliability</h4>
+                <div class="features-grid">
+                    <div class="feature-item">JWT authentication with role-based access control</div>
+                    <div class="feature-item">bcrypt password hashing and parameterised SQL queries</div>
+                    <div class="feature-item">Data minimisation: the blood bank sees a reduced clinical view</div>
+                    <div class="feature-item">Idempotent submissions, so offline retries never create duplicates</div>
+                    <div class="feature-item">Transactional updates across referral, ambulance and notification records</div>
+                </div>
+            </div>
+
+            <div class="tech-stack">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Socket.IO</span>
+                <span class="tech-tag">JWT</span>
+                <span class="tech-tag">Vite</span>
+            </div>
+
+            <div class="project-links">
+                <!-- Change this link to the exact URL of your repository -->
+                <a href="https://github.com/CBMDN/referral-platform" target="_blank" class="btn btn-secondary">💻 Source Code</a>
+            </div>
+        </div>
+
 
         <!-- Featured Project -->
         <div class="featured-project">
@@ -792,6 +846,20 @@
         <h2 class="section-title">Experience & Education</h2>
 
         <div class="experience-item">
+            <h3>Operations Engineer, Transcriber, Audio Reviewer & Video Reviewer</h3>
+            <p class="company">Workbolt AI, Lusaka, Zambia</p>
+            <p class="date">July 2026 – Present</p>
+            <ul>
+                <li>Produce high-quality verbatim transcripts from audio and video recordings, following strict company transcription protocols and quality standards</li>
+                <li>Identify and tag non-speech events such as laughter, breathing, overlapping speech and unclear audio using standardized XML tags</li>
+                <li>Review transcripts for punctuation, grammar, formatting, consistency and accuracy, and verify speaker attribution</li>
+                <li>Spell out numbers, abbreviations, currencies and symbols according to prescribed guidelines, and flag audio quality issues or ambiguities for further review</li>
+                <li>Maintain confidentiality and quality assurance standards to deliver production-ready transcription datasets for training AI speech recognition models</li>
+                <li>Work within the operations team contributing to the training of real AI models</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
             <h3>IT Intern</h3>
             <p class="company">Chilenje Level One Hospital, Lusaka, Zambia</p>
             <p class="date">October 2025 - January 2026</p>
@@ -842,4 +910,3 @@
         <p style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 3rem; font-size: 1.1rem;">
 
             I'm always interested in new opportunities and collaborations. Whether you have a project in mind
-
